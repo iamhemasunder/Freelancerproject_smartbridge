@@ -1,25 +1,16 @@
-# SB Works: MERN Freelance Ecosystem 🚀
+# React + Vite
 
-**SB Works** is a high-end freelance marketplace featuring Glassmorphism UI, real-time email alerts, and secure JWT authentication.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## ✨ Features
-- **Glassmorphism UI:** Modern frosted-glass aesthetic using Tailwind/Bootstrap.
-- **Automated Alerts:** Nodemailer integration for instant project broadcasting.
-- **Role-Based Access:** Distinct workflows for Clients and Freelancers.
-- **Traffic Tracking:** Real-time view counts for every project.
+Currently, two official plugins are available:
 
-## 🛠️ Tech Stack
-- **Frontend:** React (Vite), SweetAlert2, React-Bootstrap.
-- **Backend:** Node.js, Express.js, Nodemailer.
-- **Database:** MongoDB.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## 🚀 Installation & Setup
-2. **Backend Setup:**
-   - `cd backend`
-   - `npm install`
-   - Create a `.env` file with your `MONGO_URI` and `JWT_SECRET`.
-   - `npm start`
-3. **Frontend Setup:**
-   - `cd frontend`
-   - `npm install`
-   - `npm run dev`
+## React Compiler
+
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+
+## Expanding the ESLint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
